@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Welcome to My Academic Space
+title: Home
 permalink: /
 ---
 
