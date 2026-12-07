@@ -2,3 +2,8 @@ title: "Berra's Academic Page"
 author: "Berra"
 description: "Computer Engineering Student | Academic English Presentation & Blog"
 theme: minima
+header_pages:
+  - index.md
+  - about.md
+  - presentation.md
+  - blog.md
