@@ -1,9 +1,8 @@
-title: "Berra's Academic Page"
+title: "Berra | Computer Engineering"
 author: "Berra"
-description: "Computer Engineering Student | Academic English Presentation & Blog"
+description: "A third-year Computer Engineering student exploring embedded systems, software architecture, and modern technology."
 theme: minima
 header_pages:
   - index.md
   - about.md
   - presentation.md
-  - blog.md
