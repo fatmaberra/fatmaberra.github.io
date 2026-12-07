@@ -45,3 +45,32 @@
      font-weight: 600;
      margin-bottom: 8px;
    }
+
+// Keep long-form writing comfortable to read on every screen size.
+.post-content {
+  max-width: 46rem;
+  margin-right: auto;
+  margin-left: auto;
+  font-size: 1.05rem;
+  line-height: 1.8;
+
+  p {
+    margin-bottom: 1.5rem;
+  }
+}
+
+.post-title {
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.post-content a {
+  overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 600px) {
+  .post-content {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+}
